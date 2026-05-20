@@ -1,0 +1,6 @@
+{[ { title: 'Digital Marketing', icon: '📊' }, { title: 'AI Prompt Engineering', icon: '🤖' }, { title: 'Graphic Design', icon: '🎨' }, { title: 'Data Management', icon: '📈' }, { title: 'CRM Administration', icon: '👥' }, { title: 'Communication', icon: '💬' }, ].map((skill, idx) => (
+{ e.currentTarget.style.borderColor = '#2563eb'; e.currentTarget.style.background = 'var(--color-background-secondary)'; e.currentTarget.style.transform = 'translateY(-4px)'; }} onMouseLeave={(e) => { e.currentTarget.style.borderColor = 'var(--color-border-tertiary)'; e.currentTarget.style.transform = 'translateY(0)'; }} >
+{skill.icon}
+{skill.title}
+))}
+{/* Education */}
